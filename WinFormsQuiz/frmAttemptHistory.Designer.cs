@@ -38,11 +38,12 @@
             // lvwAttempts
             // 
             lvwAttempts.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3 });
+            lvwAttempts.Font = new Font("Microsoft YaHei UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 134);
             lvwAttempts.FullRowSelect = true;
             lvwAttempts.GridLines = true;
-            lvwAttempts.Location = new Point(109, 78);
+            lvwAttempts.Location = new Point(357, 84);
             lvwAttempts.Name = "lvwAttempts";
-            lvwAttempts.Size = new Size(900, 450);
+            lvwAttempts.Size = new Size(400, 450);
             lvwAttempts.TabIndex = 0;
             lvwAttempts.UseCompatibleStateImageBehavior = false;
             lvwAttempts.View = View.Details;
@@ -64,9 +65,10 @@
             // 
             // btnClose
             // 
-            btnClose.Location = new Point(491, 570);
+            btnClose.Font = new Font("Microsoft YaHei UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 134);
+            btnClose.Location = new Point(467, 595);
             btnClose.Name = "btnClose";
-            btnClose.Size = new Size(112, 34);
+            btnClose.Size = new Size(150, 50);
             btnClose.TabIndex = 1;
             btnClose.Text = "Close";
             btnClose.UseVisualStyleBackColor = true;
