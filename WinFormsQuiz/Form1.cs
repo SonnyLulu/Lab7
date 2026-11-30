@@ -209,7 +209,9 @@ namespace WinFormsQuiz
                 this.BackColor = Color.Black;
                 lblMessage.ForeColor = Color.White;
                 lblQuestion.ForeColor = Color.White;
+                lblUsername.ForeColor = Color.White;
                 txtAnswer.ForeColor = Color.White;
+                txtUsername.ForeColor = Color.White;
                 //btnSubmit.ForeColor = Color.Black;
                 //btnRestart.ForeColor = Color.Black;
                 //btnToggleTheme.ForeColor = Color.Black;
@@ -224,7 +226,9 @@ namespace WinFormsQuiz
                     this.BackColor = Color.White;
                     lblMessage.ForeColor = Color.Black;
                     lblQuestion.ForeColor = Color.Black;
+                    lblUsername.ForeColor= Color.Black;
                     txtAnswer.ForeColor = Color.Black;
+                    txtUsername.ForeColor= Color.Black;
                     //btnSubmit.ForeColor = Color.White;
                     //btnRestart.ForeColor = Color.White;
                     //btnToggleTheme.ForeColor = Color.White;
